@@ -8,7 +8,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: "Printing path"
-        run : pwd
-      - name: "Printing name" 
-        run: echo malak
+      - name: "Printing files before"
+        run : ls
+      - uses: actions/checkout@v3
+      - name: "Printing files after"
+        run : ls
