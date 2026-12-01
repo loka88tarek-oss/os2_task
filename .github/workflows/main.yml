@@ -16,7 +16,7 @@ jobs:
         run: docker build -t ${{ secrets.DOCKER_USERNAME }}/my-cpp-app .
 
       - name: "docker run"
-        run: 
+        run: |
           docker run -d --name cppapp ${{ secrets.DOCKER_USERNAME }}/my-cpp-app
           sleep 2
           docker ps
