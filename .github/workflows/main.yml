@@ -1,6 +1,7 @@
 on:
   push:
-    branches:master
+    branches: 
+      - master
 
 
 jobs:
@@ -11,4 +12,3 @@ jobs:
         run : pwd
       - name: "Printing name" 
         run: echo malak
-        
